@@ -3,7 +3,7 @@ module github.com/netcracker/qubership-core-lib-go-maas-bg-segmentio/v3
 go 1.26.10
 
 require (
-	github.com/moby/moby/api v1.57.0
+	github.com/moby/moby/api v1.57.1
 	github.com/netcracker/qubership-core-lib-go-bg-kafka/v3 v3.8.1
 	github.com/netcracker/qubership-core-lib-go-bg-state-monitor/v2 v2.8.1
 	github.com/netcracker/qubership-core-lib-go-maas-client/v3 v3.8.1
